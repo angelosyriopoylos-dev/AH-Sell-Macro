@@ -982,3 +982,4 @@ if __name__ == "__main__":
     root = tk.Tk()
     app = MinecraftStudioApp(root)
     root.mainloop()
+    
